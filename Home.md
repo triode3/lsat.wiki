@@ -13,12 +13,12 @@ Latest version:
 
 Supported Systems:
 - Linux:
-  - Gentoo
-  - RedHat
-  - Debian
+  - [Gentoo](https://packages.gentoo.org/packages/app-admin/lsat)
+  - [RedHat](https://www.redhat.com)
+  - [Debian](https://packages.debian.org/search?keywords=lsat)
   - Mandrake
 - Sparc:
   - SunOS (2.x)
-  - Redhat sparc
+  - Redhat Sparc
   - Mandrake Sparc
 - Apple OS X
