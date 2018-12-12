@@ -1,7 +1,7 @@
 Linux Security Auditing Tool (LSAT)
 
 The Linux Security Auditing Tool (LSAT) is a post install
-security auditor for Linux/Unix. It checks many system configurations
+security auditor for Linux/UNIX. It checks many system configurations
 and local network settings on the system for common security/config
 errors and for packages that are not needed. 
 
