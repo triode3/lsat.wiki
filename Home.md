@@ -5,6 +5,8 @@ security auditor for Linux/UNIX. It checks many system configurations
 and local network settings on the system for common security/config
 errors and for packages that are not needed. 
 
+Homepage: http://usat.sourceforge.net
+
 Latest updates: 
 - [Changelog](http://usat.sourceforge.net/changelog.html)
 
